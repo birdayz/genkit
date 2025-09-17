@@ -9,6 +9,7 @@ retract (
 
 require (
 	cloud.google.com/go/alloydbconn v1.15.3
+	cloud.google.com/go/auth v0.16.2
 	cloud.google.com/go/cloudsqlconn v1.17.2
 	cloud.google.com/go/firestore v1.18.0
 	cloud.google.com/go/logging v1.13.0
@@ -25,7 +26,7 @@ require (
 	github.com/jackc/pgx/v5 v5.7.5
 	github.com/jba/slog v0.2.0
 	github.com/lib/pq v1.10.9
-	github.com/mark3labs/mcp-go v0.29.0
+	github.com/mark3labs/mcp-go v0.39.1
 	github.com/pgvector/pgvector-go v0.3.0
 	github.com/stretchr/testify v1.10.0
 	github.com/weaviate/weaviate v1.30.0
@@ -49,7 +50,6 @@ require (
 
 require (
 	cloud.google.com/go/alloydb v1.16.1 // indirect
-	cloud.google.com/go/auth v0.16.2 // indirect
 	github.com/jackc/pgpassfile v1.0.0 // indirect
 	github.com/jackc/pgservicefile v0.0.0-20240606120523-5a60cdf6a761 // indirect
 	github.com/jackc/puddle/v2 v2.2.2 // indirect
