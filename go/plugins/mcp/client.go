@@ -172,6 +172,9 @@ func (c *GenkitMCPClient) createTransport(options MCPClientOptions) (transport.I
 		if options.StreamableHTTP.Timeout > 0 {
 			streamableHTTPOptions = append(streamableHTTPOptions, transport.WithHTTPTimeout(options.StreamableHTTP.Timeout))
 		}
+		if options.StreamableHTTP.HTTPClient != nil {
+			streamableHTTPOptions = append(streamableHTTPOptions, transport.WithHTTPBasicClient(options.StreamableHTTP.HTTPClient))
+		}
 
 		transportImpl, err := transport.NewStreamableHTTP(options.StreamableHTTP.BaseURL, streamableHTTPOptions...)
 		if err != nil {
